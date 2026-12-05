@@ -2,7 +2,7 @@
 // Publicar: ver "Publicar" no README.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "feijoadaporkinho",
+  "name": "site-feijoadaporkinho",
   "main": "src/worker.js",
   "compatibility_date": "2026-10-30",
 
